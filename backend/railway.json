@@ -1,0 +1,1 @@
+{\n  \"$schema\": \"https://railway.app/railway.schema.json\",\n  \"build\": {\n    \"builder\": \"NIXPACKS\"\n  },\n  \"deploy\": {\n    \"numReplicas\": 1,\n    \"startCommand\": \"npm start\"\n  }\n}\n
