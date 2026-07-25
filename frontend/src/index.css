@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Bebas+Neue&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Glass Effect */
+.glass {
+  @apply bg-glass-dark/40 backdrop-blur-glass border border-glass-light rounded-2xl;
+}
+
+.glass-sm {
+  @apply bg-glass-dark/30 backdrop-blur-glass border border-glass-light rounded-xl;
+}
+
+/* Glow Effects */
+.glow-text {
+  @apply text-accent drop-shadow-lg;
+  text-shadow: 0 0 20px rgba(0, 217, 255, 0.6);
+}
+
+.glow-button {
+  @apply shadow-glow hover:shadow-glow-lg transition-all duration-300;
+}
+
+/* Animations */
+.fade-in {
+  @apply animate-fade-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(10, 14, 39, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 217, 255, 0.5);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 217, 255, 0.8);
+}
+
+/* Button Animations */
+.btn-primary {
+  @apply px-6 py-3 bg-accent text-primary font-bold rounded-full transition-all duration-300 hover:shadow-glow-lg transform hover:scale-105 active:scale-95;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 bg-transparent border-2 border-accent text-accent font-bold rounded-full transition-all duration-300 hover:bg-accent hover:text-primary hover:shadow-glow-lg;
+}
+
+/* Input Styling */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+textarea,
+select {
+  @apply w-full px-4 py-2 bg-glass-dark/50 border border-glass-light rounded-lg text-secondary placeholder-gray-400 focus:outline-none focus:border-accent focus:shadow-glow transition-all duration-300;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .btn-primary,
+  .btn-secondary {
+    @apply px-4 py-2 text-sm;
+  }
+}
